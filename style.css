@@ -1,0 +1,28 @@
+
+*{
+    margin: 5;
+    padding: 5;
+box-sizing: border-box;
+
+}
+body{
+    background-color: rgb(243, 175, 219);
+
+}
+.padre{
+    height: 80vh;
+    border:7px rgb(220, 52, 153) groove;
+    margin: 5%;
+    
+    border-radius: 10px;
+    display: flex;
+}
+.hijo{
+    width: 55px;
+    height:55px ;
+    background-color: rgb(227, 88, 157);
+    margin: 1px;
+    border-radius: 5px;
+
+
+}
